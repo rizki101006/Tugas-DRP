@@ -1,34 +1,29 @@
-# Dashboard Analisis Daftar Saham (UAS DRP)
+# Dashboard Analisis Saham — Tugas UAS Data Raya dan Pemrograman (DRP)
 
-Dashboard interaktif berbasis **Streamlit** untuk mengeksplorasi kapitalisasi pasar, distribusi sektor, tren listing, dan kualitas data emiten Bursa Efek Indonesia menggunakan dataset `DaftarSaham` (1977–2022).
+Aplikasi web interaktif berbasis **Streamlit** untuk eksplorasi dan analisis data saham (UAS mata kuliah **Data Raya dan Pemrograman**).
 
-## Fitur Utama Dashboard
-- **Filter Interaktif (Sidebar):** Menyaring data berdasarkan `Sector`, `ListingBoard`, dan rentang tahun listing (`1977–2022`).
-- **Ringkasan KPI:** Menampilkan jumlah emiten unik, total `MarketCap`, total `Shares`, dan rata-rata `LastPrice`.
-- **Studi Kasus 1 (Pivot & Heatmap):** Perbandingan `MarketCap` antar `Sector` dan `ListingBoard` beserta tabel pivot.
-- **Studi Kasus 2 (Top 10 Emiten):** Grafik batang horizontal emiten dengan kapitalisasi pasar terbesar.
-- **Studi Kasus 3 (Tren & Tabel Bersih):** Tren jumlah emiten listing per tahun serta tabel verifikasi data terfilter.
+## Identitas Penyusun
+- **Nama:** Rizki Ramadhan Suparto
+- **Institusi:** Universitas Negeri Jakarta (UNJ)
+- **Mata Kuliah:** Data Raya dan Pemrograman (DRP)
+- **Repositori:** https://github.com/rizki101006/Tugas-DRP
+- **Live Dashboard:** https://dashboard-kii.streamlit.app/
 
-## Alur Data & Skrip
-| Tahap | Skrip / File | Output / Fungsi |
-| :--- | :--- | :--- |
-| Input & Cek | `Input dan Pembacaan Data.py`, `cekdata.py` | Membaca & memeriksa kualitas `Data Mentah/DaftarSaham.csv` |
-| Pembersihan | `Pembersihan Data.py` | Menghasilkan dataset bersih `DaftarSaham_clean.csv` & folder perbaikan |
-| Analisis | `analisis.py` | Menghasilkan ringkasan statistik & tabel analisis |
-| Visualisasi | `app.py` | Dashboard Streamlit (parameter tata letak `width="stretch"`) |
-| Dokumentasi | `catatan/1305625001_Rizki Ramadhan Suparto.docx` | Laporan UAS lengkap & pembahasan 3 studi kasus |
+## Ringkasan Fitur
+- **Filter Interaktif (Sidebar):** Penyaringan data berdasarkan kriteria yang tersedia pada dataset.
+- **Metrik Utama (KPI):** Ringkasan angka kunci emiten/saham secara dinamis.
+- **Visualisasi & Analisis:** *Heatmap* / tabel pivot, peringkat Top 10 emiten, dan tabel data bersih.
+- **Portabilitas Path:** Menggunakan *path* relatif agar dapat dijalankan baik secara lokal maupun di *cloud*.
 
-## Struktur Folder
-```text
-DRP PERBAIKAN/
-├── app.py                                           # Aplikasi dashboard Streamlit
-├── analisis.py                                      # Skrip analisis data
-├── cekdata.py                                       # Pemeriksaan kualitas data
-├── Pembersihan Data.py                              # Skrip pembersihan data
-├── requirements.txt                                 # Daftar dependensi Python
-├── README.md                                        # Dokumentasi repositori
-├── DaftarSaham_clean.csv                            # Dataset bersih utama
-├── Data Mentah/
-│   └── DaftarSaham.csv                              # Dataset awal
-└── catatan/
-    └── 1305625001_Rizki Ramadhan Suparto.docx       # Laporan UAS & 3 studi kasus
+## Struktur Repositori (Ringkas)
+- `app.py` — Aplikasi utama Streamlit.
+- `requirements.txt` — Daftar dependensi Python untuk *build* lokal & *cloud*.
+- `DaftarSaham_clean.csv` — Dataset bersih yang dibaca oleh aplikasi (sesuaikan jika nama file di repo berbeda).
+- `catatan/` — Dokumen pendukung / laporan (jika ada).
+- `README.md` — Dokumentasi proyek.
+
+## Menjalankan Secara Lokal
+1. *Clone* repositori:
+   ```bash
+   git clone [https://github.com/rizki101006/Tugas-DRP.git](https://github.com/rizki101006/Tugas-DRP.git)
+   cd Tugas-DRP
